@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | DevConnect</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+<div class="bg-circle circle1"></div>
+<div class="bg-circle circle2"></div>
+
+<div class="container">
+
+<div class="row justify-content-center align-items-center min-vh-100">
+
+<div class="col-lg-5 col-md-8">
+
+<div class="glass-card">
+
+<div class="text-center mb-4">
+
+<div class="logo">
+<i class="bi bi-person-circle"></i>
+</div>
+
+<h2>Create Account</h2>
+
+<p class="text-muted">
+Start your journey with us
+</p>
+
+</div>
+
+<form id="registerForm">
+
+<div class="mb-3">
+
+<label class="form-label">
+Full Name
+</label>
+
+<div class="input-group">
+
+<span class="input-group-text">
+<i class="bi bi-person"></i>
+</span>
+
+<input
+type="text"
+class="form-control"
+id="fullname"
+placeholder="John Doe">
+
+</div>
+
+<small id="nameError" class="error"></small>
+
+</div>
+
+
+<div class="mb-3">
+
+<label class="form-label">
+Email Address
+</label>
+
+<div class="input-group">
+
+<span class="input-group-text">
+<i class="bi bi-envelope"></i>
+</span>
+
+<input
+type="email"
+class="form-control"
+id="email"
+placeholder="john@example.com">
+
+</div>
+
+<small id="emailError" class="error"></small>
+
+</div>
+
+
+<div class="mb-3">
+
+<label class="form-label">
+Password
+</label>
+
+<div class="input-group">
+
+<span class="input-group-text">
+<i class="bi bi-lock"></i>
+</span>
+
+<input
+type="password"
+class="form-control"
+id="password"
+placeholder="Create Password">
+
+<button
+class="btn btn-outline-light"
+type="button"
+id="togglePassword">
+
+<i class="bi bi-eye"></i>
+
+</button>
+
+</div>
+
+<div class="progress mt-2">
+
+<div
+id="strengthBar"
+class="progress-bar"
+style="width:0%">
+</div>
+
+</div>
+
+<small id="passwordStrength"></small>
+
+</div>
+
+
+<div class="mb-3">
+
+<label class="form-label">
+Confirm Password
+</label>
+
+<div class="input-group">
+
+<span class="input-group-text">
+<i class="bi bi-shield-lock"></i>
+</span>
+
+<input
+type="password"
+class="form-control"
+id="confirmPassword"
+placeholder="Confirm Password">
+
+</div>
+
+<small id="confirmError" class="error"></small>
+
+</div>
+
+<div class="d-grid">
+
+<button
+type="submit"
+class="btn register-btn">
+
+<i class="bi bi-person-plus-fill"></i>
+
+Create Account
+
+</button>
+
+</div>
+
+</form>
+
+<div class="text-center mt-4">
+
+Already have an account?
+
+<a href="login.html">
+Login
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>
